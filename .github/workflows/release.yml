@@ -147,4 +147,3 @@ jobs:
     uses: ./.github/workflows/docker-build.yml
     with:
       tag: ${{ needs.release.outputs.version }}
-    secrets: inherit
